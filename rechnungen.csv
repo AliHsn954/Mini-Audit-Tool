@@ -1,0 +1,37 @@
+﻿rechnungsnummer;rechnungsdatum;faelligkeitsdatum;gegenpartei;betrag_eur;beschreibung
+RE-2026-001;07.12.2026;21.12.2026;Wien Office Solutions GmbH;2.991,67;Wartungspauschale Monat
+RE-2026-002;15.11.2026;29.11.2026;Franken Stahlbau AG;5.212,46;Reporting-Workshop
+RE-2026-003;04.12.2026;18.12.2026;Graz Automotive GmbH;2.069,61;Inventur-Unterstuetzung
+RE-2026-004;28.11.2026;12.12.2026;Nordstern Logistik AG;5.808,54;Projektphase 1
+RE-2026-005;10.12.2026;24.12.2026;Voralpen Food GmbH;6.360,22;Nachkalkulation Quartal
+RE-2026-006;18.12.2026;01.01.2027;Alpenbau GmbH;7.426,95;Reporting-Workshop
+RE-2026-007;21.11.2026;05.12.2026;Weser Metalltechnik AG;4.722,68;Prozessanalyse Lager
+RE-2026-008;24.11.2026;08.12.2026;Isarwerk Technik GmbH;3.632,41;Inventur-Unterstuetzung
+RE-2026-009;17.12.2026;31.12.2026;Mittelrhein Wein KG;2.748,42;E-Rechnungs-Check
+RE-2026-010;19.12.2026;02.01.2027;Helvetia Digital AG;2.290,50;Reporting-Workshop
+RE-2026-011;26.11.2026;10.12.2026;Bremen Reederei AG;1.376,46;Konzernreporting
+RE-2026-012;16.11.2026;30.11.2026;Elbe Packaging GmbH;880,06;Abschlusspruefung Vorarbeit
+RE-2026-013;30.11.2026;14.12.2026;Koeln Mobility GmbH;4.709,82;USt-Check Quartal
+RE-2026-014;18.11.2026;02.12.2026;Dresden Optik GmbH;7.218,78;Audit-Log-Einrichtung
+RE-2026-015;15.12.2026;29.12.2026;Donau Handel KG;1.223,26;Beratungsleistung Q4
+RE-2026-016;16.11.2026;30.11.2026;Neckar Solar GmbH;1.380,89;Reporting-Workshop
+RE-2026-017;15.12.2026;29.12.2026;Nordstern Logistik AG;4.013,45;Steuer-Dokumentation
+RE-2026-018;21.11.2026;05.12.2026;Innsbruck Bergbahnen GmbH;555,31;Kampagnenauswertung
+RE-2026-019;13.12.2026;27.12.2026;Zuerich Analytics AG;7.239,04;Liquiditaetsplanung
+RE-2026-020;26.11.2026;10.12.2026;Elbe Packaging GmbH;2.960,79;Budgetplanung Folgejahr
+RE-2026-021;20.11.2026;04.12.2026;Bern Immobilien AG;6.325,20;Transfer-Pricing-Review
+RE-2026-022;27.11.2026;11.12.2026;Weser Metalltechnik AG;2.201,60;Compliance-Review
+RE-2026-023;20.11.2026;04.12.2026;Alpenbau GmbH;1.828,94;KPI-Dashboard Setup
+RE-2026-024;09.12.2026;23.12.2026;Leipzig Druckerei GmbH;4.694,58;Compliance-Review
+RE-2026-025;24.11.2026;08.12.2026;Weser Metalltechnik AG;2.840,23;Forecast-Modell
+RE-2026-026;19.12.2026;02.01.2027;Franken Stahlbau AG;1.912,64;Liquiditaetsplanung
+RE-2026-027;03.12.2026;17.12.2026;Graz Automotive GmbH;1.078,72;Kurzanalyse Controlling
+RE-2026-028;15.12.2026;29.12.2026;Helvetia Digital AG;6.474,76;Transfer-Pricing-Review
+RE-2026-029;05.12.2026;19.12.2026;Voralpen Food GmbH;825,07;KPI-Dashboard Setup
+RE-2026-030;25.11.2026;09.12.2026;Hannover Industrie AG;2.294,89;Liquiditaetsplanung
+RE-2026-031;07.11.2026;21.11.2026;Elbe Packaging GmbH;3.695,03;Jahresplanung Finanzen
+RE-2026-032;23.12.2026;06.01.2027;Leipzig Druckerei GmbH;2.679,39;KPI-Dashboard Setup
+RE-2026-033;11.12.2026;25.12.2026;Koeln Mobility GmbH;2.532,01;KPI-Dashboard Setup
+ RE-2026-033  ;11.12.2026;25.12.2026;Koeln Mobility GmbH;2.532,01;KPI-Dashboard Setup (Doppelbuchung)
+RE-2026-034;17.12.2026;31.12.2026;Stuttgart Sensorik GmbH;1.670,22;Budgetplanung Folgejahr
+RE-2026-035;17.12.2026;31.12.2026;Stuttgart Sensorik GmbH;1.670,22;Budgetplanung Folgejahr (zweite Belegnr.)
